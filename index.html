@@ -1,0 +1,454 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<link rel="icon" href="IMG_20250718_014440.png">
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Divakar Mandal — programer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,200;9..144,300;9..144,400;9..144,700&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<script async src="https://www.instagram.com/embed.js"></script>
+<script src="z.js"></script>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor-outer"></div>
+<div id="cursor-inner"></div>
+<div id="cursor-label"></div>
+<div id="cursor-spotlight"></div>
+<div id="progress"></div>
+
+<!-- THEME -->
+<button id="themeBtn" aria-label="Toggle theme">
+  <span class="t-moon">🌙</span>
+</button>
+
+<!-- NAV -->
+<nav id="nav" class="glass-nav">
+  <a href="#" class="nav-brand">
+    <img src="IMG_20250718_014440.png" class="nav-photo" alt="DM">
+    Divakar Mandal
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Experience</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#services">Services</a></li>
+    
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="#about">About</a>
+  <a href="#bestwork">Best Work</a>
+  <a href="#skills">Expertise</a>
+  <a href="#work">Work</a>
+  <a href="#services">Services</a>
+  <a href="#clients">Reviews</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+
+  <div class="hero-inner">
+    <!-- LEFT -->
+    <div class="hero-left">
+      <div class="hero-status"><span class="pulse-dot"></span>Available for Projects</div>
+
+      <div class="hero-name-block">
+        <span class="hero-name-top" id="heroNameTop">Divakar</span>
+        <span class="hero-name-bottom">Mandal</span>
+      </div>
+
+      <div class="hero-role">
+        <div class="hero-role">I'm a <strong>developer-Frontend & Programer</strong></div>
+      </div>
+      <p class="hero-sub">
+        "Hi, I’m <strong>Divakar Mandal, </strong>  a passionate and curious learner with a strong interest in technology, coding,
+        <strong>and creative problem-solving</strong>,
+      </p>
+
+      <div class="hero-btns">
+        <a href="#work" class="btn-fill mag-btn"><span>  My Work</span><span>→</span></a>
+        <a href="#contact" class="btn-line mag-btn">Start a Project</a>
+      </div>
+
+      <div class="hero-metrics">
+        <div><div class="m-num" data-count="37" data-suf="+">37+</div><div class="m-lbl">Program Produced</div></div>
+        <div><div class="m-num" data-count="45" data-suf="%">45%</div><div class="m-lbl">improving Skills</div></div>
+        <div><div class="m-num" data-count="100" data-suf="%">100%</div><div class="m-lbl">On-Time Delivery</div></div>
+        <div><div class="m-num" data-count="13" data-suf="+">13+</div><div class="m-lbl">Brands Served</div></div>
+      </div>
+    </div>
+
+    <!-- RIGHT — GLASS CARD (no change photo) -->
+    <div class="hero-card-wrap">
+      <div class="hero-card" id="heroCard">
+        <div class="card-photo-wrap" id="cardPhotoWrap">
+          <img src="WhatsApp Image 2025-07-09 at 15.01.04_d67d1208.jpg" alt="Divakar Manndal" class="card-photo" id="cardPhoto">
+          <div class="card-photo-fade"></div>
+          <div class="card-location-badge"><span>📍</span>Bhilai, Chhattisgarh</div>
+        </div>
+        <div class="card-info">
+          <div class="card-info-top">
+            <div>
+              <div class="card-name">Divakar Mandal</div>
+              <div class="card-role-badge">Developer, Programer </div>
+            </div>
+            <div class="card-currently">
+              <div class="card-curr-label">Currently @</div>
+              <div class="card-curr-val">Grow in CS✦</div>
+            </div>
+          </div>
+          <div class="card-divider"></div>
+          <div class="card-badge"><span class="pulse-dot"></span>My Work as a Programmer</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint"><div class="scroll-line"></div><div class="scroll-txt"></div></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-inner">
+    <span class="m-item"> App Developer<span class="m-dot"></span></span>
+    <span class="m-item">Coder<span class="m-dot"></span></span>
+    <span class="m-item">Web Designer<span class="m-dot"></span></span>
+    <span class="m-item">Fronted<span class="m-dot"></span></span>
+    <span class="m-item"> App Developer<span class="m-dot"></span></span>
+    <span class="m-item">Coder<span class="m-dot"></span></span>
+    <span class="m-item">Web Designer<span class="m-dot"></span></span>
+    <span class="m-item">Fronted<span class="m-dot"></span></span>
+    <span class="m-item"> App Developer<span class="m-dot"></span></span>
+    <span class="m-item">Coder<span class="m-dot"></span></span>
+    <span class="m-item">Web Designer<span class="m-dot"></span></span>
+    <span class="m-item">Fronted<span class="m-dot"></span></span>
+    <span class="m-item"> App Developer<span class="m-dot"></span></span>
+    <span class="m-item">Coder<span class="m-dot"></span></span>
+    <span class="m-item">Web Designer<span class="m-dot"></span></span>
+    <span class="m-item">Fronted<span class="m-dot"></span></span>
+  </div>
+</div>
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="about-grid container">
+    <div>
+      <div class="eyebrow Developer, Programer">Personal Overview →</div>
+      <h2 class="section-title ">Tech. Professional<br><em>Story Creator</em></h2>
+      <br>
+      <p class="about-body Developer, Programer">
+        I enjoy building meaningful digital experiences, 
+        and educational content that drives <strong>whether it's through websites,</strong>And <strong>apps, or exploring cybersecurity and software development.",</strong>
+      </p>
+      <p class="about-body sr d3" style="margin-top:16px;">
+       'm always eager to expand my skills,<strong> collaborate on exciting projects,</strong> and stay up to date with the latest in tech and design. Whether it's <strong> front-end, back-end,</strong> or somewhere in between, I love turning ideas into real-world solutions. "
+       <br>
+       I am a dedicated and tech-oriented developer with a strong interest in web development. I specialize in creating responsive, user-friendly websites using modern technologies like <strong>   HTML, CSS,</strong> and JavaScript.
+      </p>
+      <br>
+      <div class="eyebrow Developer, Programer">Overview →</div>
+      <br>
+      <div class="about-pills sr d4">
+        
+        <span class="pill">→ Coding</span>
+        <span class="pill">Programer</span>
+        <span class="pill">Web Designer</span>
+        <span class="pill">MySQL</span>
+        <span class="pill">Fronted</span>
+        <span class="pill">App Developer</span>
+        <span class="pill">UI/UX Design</span>
+        <span class="pill">Video Editing</span>
+        <span class="pill">Graphic Design</span>
+        <span class="pill">photography</span>
+        <span class="pill">Web Designer</span>
+        <span class="pill">SEO</span>
+        <span class="pill">software development.</span>
+        <span class="pill">problem-solving,</span>
+        <span class="pill">Exploring cybersecurity</span>
+      </div>
+    </div>
+    <div class="about-exp-grid">
+      <div class="exp-card sr d1" data-tilt>
+        <div class="exp-num">37+</div>
+        <div class="exp-lbl">Program Produced</div>
+        <div class="exp-sub"></div>
+      </div>
+      <div class="exp-card sr d2" data-tilt>
+        <div class="exp-num">13+</div>
+        <div class="exp-lbl">Brands Served</div>
+        <div class="exp-sub"></div>
+      </div>
+      <div class="exp-card sr d3" data-tilt>
+        <div class="exp-num">45%</div>
+        <div class="exp-lbl">improving Skills</div>
+        <div class="exp-sub"></div>
+      </div>
+      <div class="exp-card sr d4" data-tilt>
+        <div class="exp-num">100%</div>
+        <div class="exp-lbl">On-Time Delivery</div>
+        <div class="exp-sub"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ══ SELECTED WORK (Netflix Style) ══ -->
+<section id="work">
+  <div class="work-inner container">
+    <div class="work-header">
+      <div>
+        <div class=""></div>
+        <h2 class=""><em></em></h2>
+      </div>
+    </div>
+
+    <div class="filter-row sr d2">
+      
+    </div>
+  </div>
+
+   
+
+
+<!-- ══ EXPERTISE / SKILLS ══ -->
+<section id="skills">
+  <div class="skills-inner container">
+    <div class="eyebrow sr"> I Knowing → </div>
+    <h2 class="section-title sr d1">Experience  →<em></em></h2>
+
+    <div class="skills-layout">
+      <!-- Skill Bars -->
+      <div class="skills-bars sr d2">
+        <h3 class="skills-sub-title"></h3>
+        <div class="bar-item sr d1" style="--w:91%">
+          <div class="bar-head"><span class="bar-name">  UI/UX Design →</span><span class="bar-pct">91%</span></div>
+          <div class="bar-track"><div class="bar-fill"></div></div>
+        </div>
+        <div class="bar-item sr d2" style="--w:93%">
+          <div class="bar-head"><span class="bar-name">Web Develop </span><span class="bar-pct">93%</span></div>
+          <div class="bar-track"><div class="bar-fill"></div></div>
+        </div>
+        <div class="bar-item sr d3" style="--w:91%">
+          <div class="bar-head"><span class="bar-name">photography </span><span class="bar-pct">96%</span></div>
+          <div class="bar-track"><div class="bar-fill"></div></div>
+        </div>
+        <div class="bar-item sr d4" style="--w:89%">
+          <div class="bar-head"><span class="bar-name">Video Editing </span><span class="bar-pct">89%</span></div>
+          <div class="bar-track"><div class="bar-fill"></div></div>
+        </div>
+        <div class="bar-item sr d5" style="--w:85%">
+          <div class="bar-head"><span class="bar-name">Graphic Design </span><span class="bar-pct">88%</span></div>
+          <div class="bar-track"><div class="bar-fill"></div></div>
+        </div>
+        <br>
+        <br>
+          <div class="bar-track"><div class="bar-fill"></div></div>
+        </div>
+      </div>
+
+      <!-- Tool Grid -->
+      <div class="tools-panel sr d3"><br>
+        <div class="eyebrow sr"> Tools &amp; Software →</div>
+        <h3 class="skills-sub-title"></h3>
+        <div class="tool-grid">
+          <div class="tool-tile sr d1">
+            <div class="tool-ico">💻</div>
+            <div class="tool-name">HTML</div>
+            <div class="tool-level">Expert</div>
+          </div>
+          <div class="tool-tile sr d2">
+            <div class="tool-ico">🎨</div>
+            <div class="tool-name">CSS</div>
+            <div class="tool-level">Expert</div>
+          </div>
+          <div class="tool-tile sr d3">
+            <div class="tool-ico">⚡</div>
+            <div class="tool-name">JavaScript</div>
+            <div class="tool-level">Advanced</div>
+          </div>
+          <div class="tool-tile sr d4">
+            <div class="tool-ico">🖌️</div>
+            <div class="tool-name">IntelliJ IDEA</div>
+            <div class="tool-level"></div>
+          </div>
+          <div class="tool-tile sr d1">
+            <div class="tool-ico">🚀</div>
+            <div class="tool-name">MySQL</div>
+            <div class="tool-level">Advanced</div>
+          </div>
+          <div class="tool-tile sr d2">
+            <div class="tool-ico">🛠️</div>
+            <div class="tool-name">Node.js</div>
+            <div class="tool-level">Advanced</div>
+          </div>
+          <div class="tool-tile sr d3">
+            <div class="tool-ico">🗄️</div>
+            <div class="tool-name">Firebase</div>
+            <div class="tool-level">Intermediate</div>
+          </div>
+          <div class="tool-tile sr d4">
+            <div class="tool-ico">🌐</div>
+            <div class="tool-name">XAMPP</div>
+            <div class="tool-level">Expert</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section id="services">
+  <div class="services-top container">
+    <div><div class="eyebrow sr">Services → </div><h2 class="section-title sr d1">Core <em>Services</em></h2></div>
+    <a href="#contact" class="btn-line sr d2 mag-btn">Discuss a Project →</a>
+  </div>
+  <div class="srv-grid container">
+    <div class="srv-tile sr d1" data-tilt>
+      <div class="srv-num">01</div>
+      <div class="srv-ico">💻</div>
+      <div class="srv-title">Web Develop</div>
+      <div class="srv-desc">building and maintaining websites and web applications that run on the internet..</div>
+      <div class="srv-tag">Frontend Development - Full Stack Development</div>
+    </div>
+    <div class="srv-tile sr d2" data-tilt>
+      <div class="srv-num">02</div>
+      <div class="srv-ico">⚙️</div>
+      <div class="srv-title">UI/UX Design</div>
+      <div class="srv-desc">UI/UX Design focuses on creating websites and apps that are easy to use, visually attractive, and user-friendly.
+
+UI (User Interface) → How things look (colors, buttons, layout)
+UX (User Experience) → How things feel (easy, smooth, useful).</div>
+      <div class="srv-tag">Design UI · Create wireframes</div>
+    </div>
+    <div class="srv-tile sr d3" data-tilt>
+      <div class="srv-num">03</div>
+      <div class="srv-ico">🎨</div>
+      <div class="srv-title">Graphic Design</div>
+      <div class="srv-desc">creating visual content (images, posters, logos, social media posts) to communicate ideas and messages effectively..</div>
+      <div class="srv-tag">Colo - Typography also Layout</div>
+    </div>
+    <div class="srv-tile sr d1" data-tilt>
+      <div class="srv-num">04</div>
+      <div class="srv-ico">🌐</div>
+      <div class="srv-title">SEO</div>
+      <div class="srv-desc">improving a website so it ranks higher on search engines like Google. Higher ranking = more visitors (traffic)..</div>
+      <div class="srv-tag">On-Page SEO - Technical SEO</div>
+    </div>
+    <div class="srv-tile sr d2" data-tilt>
+      <div class="srv-num">05</div>
+      <div class="srv-ico">🎥</div>
+      <div class="srv-title">Video Editing</div>
+      <div class="srv-desc">arranging, and improving video clips to create a final polished video. It helps tell a story in a creative and engaging way.</div>
+      <div class="srv-tag">Text & Titles</div>
+    </div>
+    <div class="srv-tile sr d3" data-tilt>
+      <div class="srv-num">06</div>
+      <div class="srv-ico">📸</div>
+      <div class="srv-title">photography</div>
+      <div class="srv-desc">It helps preserve moments, tell stories, and express creativity..</div>
+      <div class="srv-tag">Portrait 📸  Wildlife</div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ══ CONTACT ══ -->
+<section id="contact">
+  <div class="contact-bg-text">Let's Work</div>
+  <div class="container">
+    <div class="contact-layout">
+      <div class="contact-left">
+        <div class="eyebrow sr">Get in → </div>
+        <h2 class="section-title sr d1">Let's Work<br><em><br>Together</em></h2>
+        <p class="sr d2"></p>
+        <div class="ci-list sr d3">
+          <div class="ci">
+            <div class="ci-icon">✉️</div>
+            <div>
+              <div class="ci-lbl">Email</div>
+              <div class="ci-val"><a" target="_blank">mandaldivakar737@gmail.com</div>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">📞</div>
+            <div>
+              <div class="ci-lbl">Phone / WhatsApp</div>
+              <div class="ci-val"><a href="tel:+91 9399796757">+91 9399796757</a></div>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">💼</div>
+            <div>
+              <div class="ci-lbl">LinkedIn</div>
+              <div class="ci-val"><a href="https://www.linkedin.com/in/divakar-mandal-b2264231b?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BAHn3bfPbTt%2BGOWuNVf3NwQ%3D%3D" target="_blank">Divakar Mandal</a></div>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">📍</div>
+            <div>
+              <div class="ci-lbl">Location</div>
+              <div class="ci-val">Bhilai, Chhattisgarh </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class='c-form glass-panel sr-r d2' method='POST' name='contact'>
+        <input type="hidden" name="form-name" value="contact">
+        <p hidden><label>Don't fill this out: <input name="bot-field"></label></p>
+        <div class="c-form-top">
+          <div class="c-form-kicker">Start a Project → </div>
+          <div class="c-form-title">Content me</div>
+        </div>
+        <div class="fg-row">
+          <div class="fg"><input type="text" id="fn" name="name" placeholder="Full Name" required><label for="fn">Full Name</label></div>
+          <div class="fg"><input type="email" id="fe" name="email" placeholder="Email Address" required><label for="fe">Email Address</label></div>
+        </div>
+        <div class="fg"><input type="text" id="fc" name="company" placeholder="Company / Brand"><label for="fc">Company / Brand</label></div>
+        <div class="fg"><input type="text" id="fs" name="service" placeholder="Service Required"><label for="fs">Service Required</label></div>
+        <div class="fg"><textarea id="fm" name="message" rows="5" placeholder="Your Message"></textarea><label for="fm">Your Message</label></div>
+        <button class="c-submit mag-btn" id="submitBtn" type="submit">
+          <span class="c-submit-text">Send Message</span>
+          <span class="c-submit-arrow">&rarr;</span>
+        </button>
+        <div class="form-success" id="formSuccess" aria-live="polite">
+          <div class="form-success-icon">&check;</div>
+          <div>
+            <div class="form-success-title">Message Sent Successfully</div>
+            <div class="form-success-text">Thank you for reaching out. I'll reply within 24 hours.</div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo"> 𝒟𝒾𝓋𝒶𝓀𝒶𝓇 𝑀𝒶𝓃𝒹𝒶𝓁<span>.</span></div>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/divakar-mandal-b2264231b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B%2BDHZP48aQ1aNir%2BZ3kjPNQ%3D%3D" target="_blank">LinkedIn</a>
+      <a href="" target="_blank">Email</a>
+      <a href="tel:+919399796757">WhatsApp</a>
+    </div>
+    <div class="footer-copy">Divakar Mandal - programer - Bhilai, Chhattisgarh(pakhanjor)</div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
